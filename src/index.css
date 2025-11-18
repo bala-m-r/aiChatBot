@@ -1,0 +1,23 @@
+:root {
+  font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #221b44;
+  background-color: #f4f1ff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f4f1ff;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
